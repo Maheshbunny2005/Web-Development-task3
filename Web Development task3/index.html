@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🚀 Smart Productivity Dashboard</h1>
+    <button onclick="toggleMode()">🌙 Mode</button>
+</header>
+
+<div class="container">
+
+    <!-- Task Manager -->
+    <section class="card">
+        <h2>✅ Task Manager</h2>
+        <input type="text" id="taskInput" placeholder="Enter task">
+        <button onclick="addTask()">Add Task</button>
+        <ul id="taskList"></ul>
+    </section>
+
+    <!-- Notes -->
+    <section class="card">
+        <h2>📝 Quick Notes</h2>
+        <textarea id="noteInput" placeholder="Write note"></textarea>
+        <button onclick="saveNote()">Save Note</button>
+        <p id="savedNote"></p>
+    </section>
+
+    <!-- Weather -->
+    <section class="card">
+        <h2>☁ Weather</h2>
+        <input type="text" id="city" placeholder="Enter city">
+        <button onclick="getWeather()">Get Weather</button>
+        <p id="weatherResult"></p>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
